@@ -25,10 +25,6 @@ public class no2 {
                 min = arr[i];
             }
         }
-        System.out.print(min+" ");
-        System.out.print(maks);
-        System.out.println();
-
-        
+        System.out.println(min + " " + maks);
     }
 }
